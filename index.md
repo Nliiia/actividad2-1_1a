@@ -3,5 +3,9 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: home
+title: Apuntes IAW
+Author: Natalia Arce
 ---
-Bienvenidos a mis apuntes de Implantacion de aplicaciones web
+# APUNTES IAW  
+Bienvenidos a mi pagina de apuntes desplegado en **Github Pages**
+
